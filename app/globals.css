@@ -1,7 +1,7 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
-:root { color-scheme: dark; --gold:#FFBF00; --ink:#080808; --muted:#a5a5a5; }
+:root { color-scheme: dark; --gold:#168BFF; --ink:#080808; --muted:#a5a5a5; }
 * { box-sizing:border-box; }
 html { scroll-behavior:smooth; scroll-padding-top:90px; }
 body { margin:0; background:var(--ink); color:#f5f5f5; font-family:Arial, Helvetica, sans-serif; }
@@ -14,12 +14,12 @@ button,input,select,textarea { font:inherit; }
 .section-title { font-family:"Arial Narrow",Impact,sans-serif; font-stretch:condensed; text-transform:uppercase; letter-spacing:-.045em; line-height:.94; font-size:clamp(42px,6vw,76px); }
 .metal-grid { background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px); background-size:48px 48px; }
 .gold-button { display:inline-flex; align-items:center; justify-content:center; gap:10px; padding:15px 20px; background:var(--gold); color:#090909; font-size:12px; font-weight:900; letter-spacing:.06em; text-transform:uppercase; transition:transform .25s,box-shadow .25s,background .25s; }
-.gold-button:hover { transform:translateY(-3px); box-shadow:0 12px 34px #ffbf0040; background:#ffd34e; }
+.gold-button:hover { transform:translateY(-3px); box-shadow:0 12px 34px #168bff40; background:#58b5ff; }
 .outline-button { display:inline-flex; align-items:center; justify-content:center; gap:10px; padding:14px 19px; border:1px solid #ffffff38; color:#fff; font-size:12px; font-weight:800; letter-spacing:.06em; text-transform:uppercase; transition:border-color .2s,background .2s; }
 .outline-button:hover { border-color:var(--gold); background:#ffbf0010; }
 .glass { background:rgba(10,10,10,.78); border:1px solid #ffffff17; backdrop-filter:blur(18px); }
 .service-card { background:linear-gradient(145deg,#171717,#0d0d0d); border:1px solid #ffffff12; transition:transform .35s,border-color .35s,box-shadow .35s; }
-.service-card:hover { transform:translateY(-7px); border-color:#ffbf0080; box-shadow:0 22px 50px #0009,0 0 35px #ffbf0010; }
+.service-card:hover { transform:translateY(-7px); border-color:#168bff80; box-shadow:0 22px 50px #0009,0 0 35px #168bff10; }
 .photo-overlay { background:linear-gradient(0deg,#050505 0%,#050505a8 38%,transparent 100%); }
 input,textarea,select { width:100%; background:#111; border:1px solid #ffffff24; color:white; padding:14px 15px; outline:none; border-radius:0; }
 input:focus,textarea:focus,select:focus { border-color:var(--gold); }
